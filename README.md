@@ -1,2 +1,2 @@
-# Resume.github.io
+# Greeshmanth Muchu Resume
 
